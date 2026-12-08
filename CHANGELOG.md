@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the yum-amazon cookbook.
 
+## [5.0.2](https://github.com/sous-chefs/yum-amazon/compare/v5.0.1...v5.0.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([048ed0f](https://github.com/sous-chefs/yum-amazon/commit/048ed0fbe7494f7aad11838d7f88372093098a4d))
+
 ## [5.0.1](https://github.com/sous-chefs/yum-amazon/compare/v5.0.0...v5.0.1) (2026-07-09)
 
 
